@@ -1,20 +1,20 @@
 {
-  "version": 538,
-  "updated": "2026-11-28 22:24",
+  "version": 539,
+  "updated": "2026-11-29 15:21",
   "weights": {
     "pythagorean": 0.5,
     "efficiency": 0.2585,
     "four_factors": 0.1499,
     "form": 0.05,
     "home_adv": 0.045,
-    "total_bias": -1.2000000000000117,
+    "total_bias": -1.3000000000000118,
     "pace_weight": 1.0,
     "def_penalty": 0.98,
     "b2b_penalty": 0.97,
-    "strong_ou_threshold": 13.0
+    "strong_ou_threshold": 12.5
   },
   "notes": [
-    "total_bias: -1.10 \u2192 -1.20 (avg error was +5.2pts)",
-    "strong_ou_threshold: 13.5 \u2192 13.0 (Strong O/U hitting 83%)"
+    "total_bias: -1.20 \u2192 -1.30 (avg error was +5.4pts)",
+    "strong_ou_threshold: 13.0 \u2192 12.5 (Strong O/U hitting 80%)"
   ]
 }
