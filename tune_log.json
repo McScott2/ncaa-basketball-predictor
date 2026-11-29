@@ -12799,5 +12799,30 @@
       "b2b_penalty": 0.97,
       "strong_ou_threshold": 12.5
     }
+  },
+  {
+    "date": "2026-11-29",
+    "version": 540,
+    "analysis": {
+      "ou_acc": 51.0,
+      "win_acc": 56.9,
+      "avg_total_error": 5.39
+    },
+    "changes": [
+      "total_bias: -1.30 \u2192 -1.40 (avg error was +5.4pts)",
+      "strong_ou_threshold: 12.5 \u2192 12.0 (Strong O/U hitting 80%)"
+    ],
+    "weights": {
+      "pythagorean": 0.5,
+      "efficiency": 0.2585,
+      "four_factors": 0.1499,
+      "form": 0.05,
+      "home_adv": 0.045,
+      "total_bias": -1.400000000000012,
+      "pace_weight": 1.0,
+      "def_penalty": 0.98,
+      "b2b_penalty": 0.97,
+      "strong_ou_threshold": 12.0
+    }
   }
 ]
