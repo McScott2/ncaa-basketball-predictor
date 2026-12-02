@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-02 01:51",
+  "updated": "2026-12-02 13:37",
   "stats": {
-    "total_hits": 403,
-    "total_picks": 793,
-    "accuracy": 50.8,
+    "total_hits": 409,
+    "total_picks": 801,
+    "accuracy": 51.1,
     "best_day": "2026-04-23",
     "best_pct": 100.0,
-    "days_tracked": 143
+    "days_tracked": 144
   },
   "nba_today": {
     "date": "2026-12-02",
@@ -18862,7 +18862,11 @@
           "edge": 1.7,
           "strong_ou": false,
           "line_source": "Vegas",
-          "result": "pending"
+          "result": "hit",
+          "actual_total": 231,
+          "actual_home": 107,
+          "actual_away": 124,
+          "win_result": "miss"
         },
         {
           "matchup": "Memphis Grizzlies @ Philadelphia 76ers",
@@ -18879,7 +18883,11 @@
           "edge": 4.4,
           "strong_ou": false,
           "line_source": "Vegas",
-          "result": "pending"
+          "result": "hit",
+          "actual_total": 200,
+          "actual_home": 103,
+          "actual_away": 97,
+          "win_result": "hit"
         },
         {
           "matchup": "Atlanta Hawks @ Miami Heat",
@@ -18896,7 +18904,11 @@
           "edge": 6.3,
           "strong_ou": false,
           "line_source": "Vegas",
-          "result": "pending"
+          "result": "hit",
+          "actual_total": 205,
+          "actual_home": 105,
+          "actual_away": 100,
+          "win_result": "miss"
         },
         {
           "matchup": "New York Knicks @ Chicago Bulls",
@@ -18913,7 +18925,11 @@
           "edge": 2.1,
           "strong_ou": false,
           "line_source": "Vegas",
-          "result": "pending"
+          "result": "hit",
+          "actual_total": 240,
+          "actual_home": 123,
+          "actual_away": 117,
+          "win_result": "miss"
         },
         {
           "matchup": "Toronto Raptors @ Houston Rockets",
@@ -18930,7 +18946,11 @@
           "edge": 1.5,
           "strong_ou": false,
           "line_source": "Vegas",
-          "result": "pending"
+          "result": "hit",
+          "actual_total": 233,
+          "actual_home": 119,
+          "actual_away": 114,
+          "win_result": "hit"
         },
         {
           "matchup": "LA Clippers @ Phoenix Suns",
@@ -18947,7 +18967,11 @@
           "edge": 4.2,
           "strong_ou": false,
           "line_source": "Vegas",
-          "result": "pending"
+          "result": "miss",
+          "actual_total": 198,
+          "actual_home": 94,
+          "actual_away": 104,
+          "win_result": "miss"
         },
         {
           "matchup": "Utah Jazz @ Golden State Warriors",
@@ -18964,7 +18988,11 @@
           "edge": 10.8,
           "strong_ou": false,
           "line_source": "Vegas",
-          "result": "pending"
+          "result": "hit",
+          "actual_total": 224,
+          "actual_home": 110,
+          "actual_away": 114,
+          "win_result": "miss"
         },
         {
           "matchup": "Minnesota Timberwolves @ Portland Trail Blazers",
@@ -18981,10 +19009,22 @@
           "edge": 0.4,
           "strong_ou": false,
           "line_source": "Vegas",
-          "result": "pending"
+          "result": "miss",
+          "actual_total": 217,
+          "actual_home": 104,
+          "actual_away": 113,
+          "win_result": "hit"
         }
       ],
-      "total": 8
+      "total": 8,
+      "result": {
+        "hits": 6,
+        "total": 8,
+        "pct": 75.0,
+        "win_hits": 3,
+        "win_total": 8,
+        "win_pct": 37.5
+      }
     },
     {
       "date": "2026-12-02",
