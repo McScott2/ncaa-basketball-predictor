@@ -1,6 +1,6 @@
 {
-  "version": 548,
-  "updated": "2026-12-04 23:01",
+  "version": 549,
+  "updated": "2026-12-05 15:26",
   "weights": {
     "pythagorean": 0.5,
     "efficiency": 0.2585,
@@ -11,12 +11,11 @@
     "pace_weight": 1.0,
     "def_penalty": 0.98,
     "b2b_penalty": 0.97,
-    "strong_ou_threshold": 12.0
+    "strong_ou_threshold": 12.5
   },
   "notes": [
-    "total_bias: -2.10 \u2192 -2.20 (avg error was +5.4pts)",
-    "strong_ou_threshold: 11.5 \u2192 12.0 (Strong O/U only 40%)",
-    "pythagorean: 0.500 \u2192 0.500 (win acc low at 45%)",
+    "strong_ou_threshold: 12.0 \u2192 12.5 (Strong O/U only 40%)",
+    "pythagorean: 0.500 \u2192 0.500 (win acc low at 48%)",
     "form: 0.050 \u2192 0.050"
   ]
 }

@@ -1,52 +1,52 @@
 {
-  "updated": "2026-12-04 23:01",
+  "updated": "2026-12-05 15:26",
   "stats": {
     "total_hits": 415,
-    "total_picks": 815,
-    "accuracy": 50.9,
+    "total_picks": 817,
+    "accuracy": 50.8,
     "best_day": "2026-04-23",
     "best_pct": 100.0,
-    "days_tracked": 146
+    "days_tracked": 147
   },
   "nba_today": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "predictions": [
       {
-        "matchup": "Philadelphia 76ers @ Atlanta Hawks",
-        "pick": "Atlanta Hawks",
-        "conf": 0.7322,
+        "matchup": "Boston Celtics @ Detroit Pistons",
+        "pick": "Boston Celtics",
+        "conf": 0.7555,
         "ou": "OVER",
-        "ou_line": 227.5,
-        "total": 231.9,
+        "ou_line": 207.5,
+        "total": 229.8,
         "fh_ou": "OVER",
-        "fh_line": 108.1,
+        "fh_line": 98.6,
         "god": true,
-        "tipoff": "01:00 AM WAT",
+        "tipoff": "01:30 AM WAT",
         "day": "TODAY",
-        "edge": 4.4,
-        "strong_ou": false,
+        "edge": 22.3,
+        "strong_ou": true,
         "line_source": "Vegas",
         "result": "pending"
       },
       {
-        "matchup": "San Antonio Spurs @ Dallas Mavericks",
-        "pick": "Dallas Mavericks",
-        "conf": 0.8086,
+        "matchup": "Memphis Grizzlies @ Portland Trail Blazers",
+        "pick": "Memphis Grizzlies",
+        "conf": 0.5548,
         "ou": "UNDER",
         "ou_line": 224.5,
-        "total": 219.9,
+        "total": 219.0,
         "fh_ou": "UNDER",
         "fh_line": 106.6,
-        "god": true,
-        "tipoff": "03:30 AM WAT",
+        "god": false,
+        "tipoff": "04:00 AM WAT",
         "day": "TODAY",
-        "edge": 4.6,
+        "edge": 5.5,
         "strong_ou": false,
         "line_source": "Vegas",
         "result": "pending"
       }
     ],
-    "saved_at": "2026-12-04 14:35"
+    "saved_at": "2026-12-05 15:26"
   },
   "nba_history": [
     {
@@ -19213,7 +19213,11 @@
           "edge": 4.4,
           "strong_ou": false,
           "line_source": "Vegas",
-          "result": "pending"
+          "result": "miss",
+          "actual_total": 205,
+          "actual_home": 107,
+          "actual_away": 98,
+          "win_result": "hit"
         },
         {
           "matchup": "San Antonio Spurs @ Dallas Mavericks",
@@ -19228,6 +19232,58 @@
           "tipoff": "03:30 AM WAT",
           "day": "TODAY",
           "edge": 4.6,
+          "strong_ou": false,
+          "line_source": "Vegas",
+          "result": "miss",
+          "actual_total": 251,
+          "actual_home": 122,
+          "actual_away": 129,
+          "win_result": "miss"
+        }
+      ],
+      "total": 2,
+      "result": {
+        "hits": 0,
+        "total": 2,
+        "pct": 0.0,
+        "win_hits": 1,
+        "win_total": 2,
+        "win_pct": 50.0
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "predictions": [
+        {
+          "matchup": "Boston Celtics @ Detroit Pistons",
+          "pick": "Boston Celtics",
+          "conf": 0.7555,
+          "ou": "OVER",
+          "ou_line": 207.5,
+          "total": 229.8,
+          "fh_ou": "OVER",
+          "fh_line": 98.6,
+          "god": true,
+          "tipoff": "01:30 AM WAT",
+          "day": "TODAY",
+          "edge": 22.3,
+          "strong_ou": true,
+          "line_source": "Vegas",
+          "result": "pending"
+        },
+        {
+          "matchup": "Memphis Grizzlies @ Portland Trail Blazers",
+          "pick": "Memphis Grizzlies",
+          "conf": 0.5548,
+          "ou": "UNDER",
+          "ou_line": 224.5,
+          "total": 219.0,
+          "fh_ou": "UNDER",
+          "fh_line": 106.6,
+          "god": false,
+          "tipoff": "04:00 AM WAT",
+          "day": "TODAY",
+          "edge": 5.5,
           "strong_ou": false,
           "line_source": "Vegas",
           "result": "pending"
