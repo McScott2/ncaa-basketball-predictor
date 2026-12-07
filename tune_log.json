@@ -13140,5 +13140,30 @@
       "b2b_penalty": 0.97,
       "strong_ou_threshold": 13.0
     }
+  },
+  {
+    "date": "2026-12-07",
+    "version": 553,
+    "analysis": {
+      "ou_acc": 55.0,
+      "win_acc": 52.5,
+      "avg_total_error": 2.09
+    },
+    "changes": [
+      "pythagorean: 0.500 \u2192 0.500 (win acc low at 52%)",
+      "form: 0.050 \u2192 0.050"
+    ],
+    "weights": {
+      "pythagorean": 0.5,
+      "efficiency": 0.2585,
+      "four_factors": 0.1499,
+      "form": 0.05,
+      "home_adv": 0.045,
+      "total_bias": -2.400000000000013,
+      "pace_weight": 1.0,
+      "def_penalty": 0.98,
+      "b2b_penalty": 0.97,
+      "strong_ou_threshold": 13.0
+    }
   }
 ]

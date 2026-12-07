@@ -1,6 +1,6 @@
 {
-  "version": 552,
-  "updated": "2026-12-06 22:40",
+  "version": 553,
+  "updated": "2026-12-07 18:55",
   "weights": {
     "pythagorean": 0.5,
     "efficiency": 0.2585,
@@ -14,8 +14,7 @@
     "strong_ou_threshold": 13.0
   },
   "notes": [
-    "total_bias: -2.30 \u2192 -2.40 (avg error was +3.2pts)",
-    "pythagorean: 0.500 \u2192 0.500 (win acc low at 51%)",
+    "pythagorean: 0.500 \u2192 0.500 (win acc low at 52%)",
     "form: 0.050 \u2192 0.050"
   ]
 }
