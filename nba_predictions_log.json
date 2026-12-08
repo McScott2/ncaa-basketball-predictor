@@ -19436,7 +19436,11 @@
         "edge": 3.3,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "miss",
+        "actual_total": 248,
+        "actual_home": 138,
+        "actual_away": 110,
+        "win_result": "hit"
       },
       {
         "matchup": "Charlotte Hornets @ Toronto Raptors",
@@ -19453,7 +19457,11 @@
         "edge": 8.2,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "hit",
+        "actual_total": 228,
+        "actual_home": 117,
+        "actual_away": 111,
+        "win_result": "miss"
       },
       {
         "matchup": "Brooklyn Nets @ Chicago Bulls",
@@ -19470,7 +19478,11 @@
         "edge": 10.3,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "hit",
+        "actual_total": 209,
+        "actual_home": 91,
+        "actual_away": 118,
+        "win_result": "miss"
       },
       {
         "matchup": "Golden State Warriors @ New Orleans Pelicans",
@@ -19487,9 +19499,61 @@
         "edge": 10.9,
         "strong_ou": false,
         "line_source": "Vegas",
+        "result": "miss",
+        "actual_total": 239,
+        "actual_home": 119,
+        "actual_away": 120,
+        "win_result": "hit"
+      }
+    ],
+    "saved_at": "2026-12-07 18:55",
+    "result": {
+      "hits": 2,
+      "total": 4,
+      "pct": 50.0,
+      "win_hits": 2,
+      "win_total": 4,
+      "win_pct": 50.0
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "predictions": [
+      {
+        "matchup": "Boston Celtics @ Atlanta Hawks",
+        "pick": "Boston Celtics",
+        "conf": 0.7663,
+        "ou": "OVER",
+        "ou_line": 216.5,
+        "total": 235.4,
+        "fh_ou": "OVER",
+        "fh_line": 102.8,
+        "god": true,
+        "tipoff": "01:00 AM WAT",
+        "day": "TODAY",
+        "edge": 18.9,
+        "strong_ou": true,
+        "line_source": "Vegas",
+        "result": "pending"
+      },
+      {
+        "matchup": "San Antonio Spurs @ Memphis Grizzlies",
+        "pick": "Memphis Grizzlies",
+        "conf": 0.7006,
+        "ou": "UNDER",
+        "ou_line": 219.5,
+        "total": 219.3,
+        "fh_ou": "UNDER",
+        "fh_line": 104.3,
+        "god": true,
+        "tipoff": "03:30 AM WAT",
+        "day": "TODAY",
+        "edge": 0.2,
+        "strong_ou": false,
+        "line_source": "Vegas",
         "result": "pending"
       }
     ],
-    "saved_at": "2026-12-07 18:55"
+    "saved_at": "2026-12-08 04:50"
   }
 ]
