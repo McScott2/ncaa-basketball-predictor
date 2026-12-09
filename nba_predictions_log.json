@@ -19534,7 +19534,11 @@
         "edge": 18.9,
         "strong_ou": true,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "miss",
+        "actual_total": 208,
+        "actual_home": 97,
+        "actual_away": 111,
+        "win_result": "hit"
       },
       {
         "matchup": "San Antonio Spurs @ Memphis Grizzlies",
@@ -19551,9 +19555,21 @@
         "edge": 0.2,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "hit",
+        "actual_total": 200,
+        "actual_home": 91,
+        "actual_away": 109,
+        "win_result": "miss"
       }
     ],
-    "saved_at": "2026-12-08 04:50"
+    "saved_at": "2026-12-08 04:50",
+    "result": {
+      "hits": 1,
+      "total": 2,
+      "pct": 50.0,
+      "win_hits": 1,
+      "win_total": 2,
+      "win_pct": 50.0
+    }
   }
 ]
