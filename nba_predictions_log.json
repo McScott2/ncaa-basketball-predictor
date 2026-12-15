@@ -20234,7 +20234,11 @@
         "edge": 5.2,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "miss",
+        "actual_total": 209,
+        "actual_home": 110,
+        "actual_away": 99,
+        "win_result": "hit"
       },
       {
         "matchup": "Brooklyn Nets @ Detroit Pistons",
@@ -20251,7 +20255,11 @@
         "edge": 13.0,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "hit",
+        "actual_total": 214,
+        "actual_home": 106,
+        "actual_away": 108,
+        "win_result": "miss"
       },
       {
         "matchup": "Philadelphia 76ers @ Orlando Magic",
@@ -20268,7 +20276,11 @@
         "edge": 4.9,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "hit",
+        "actual_total": 234,
+        "actual_home": 133,
+        "actual_away": 101,
+        "win_result": "miss"
       },
       {
         "matchup": "Washington Wizards @ Boston Celtics",
@@ -20285,7 +20297,11 @@
         "edge": 12.6,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "hit",
+        "actual_total": 237,
+        "actual_home": 134,
+        "actual_away": 103,
+        "win_result": "hit"
       },
       {
         "matchup": "Miami Heat @ Chicago Bulls",
@@ -20302,7 +20318,11 @@
         "edge": 14.7,
         "strong_ou": true,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "miss",
+        "actual_total": 245,
+        "actual_home": 120,
+        "actual_away": 125,
+        "win_result": "miss"
       },
       {
         "matchup": "Milwaukee Bucks @ Dallas Mavericks",
@@ -20319,7 +20339,11 @@
         "edge": 4.2,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "hit",
+        "actual_total": 223,
+        "actual_home": 119,
+        "actual_away": 104,
+        "win_result": "hit"
       },
       {
         "matchup": "Golden State Warriors @ Memphis Grizzlies",
@@ -20336,7 +20360,11 @@
         "edge": 1.6,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "hit",
+        "actual_total": 264,
+        "actual_home": 135,
+        "actual_away": 129,
+        "win_result": "miss"
       },
       {
         "matchup": "New York Knicks @ Houston Rockets",
@@ -20353,7 +20381,11 @@
         "edge": 6.8,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "hit",
+        "actual_total": 220,
+        "actual_home": 107,
+        "actual_away": 113,
+        "win_result": "hit"
       },
       {
         "matchup": "Atlanta Hawks @ Phoenix Suns",
@@ -20370,7 +20402,11 @@
         "edge": 12.5,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "hit",
+        "actual_total": 230,
+        "actual_home": 124,
+        "actual_away": 106,
+        "win_result": "miss"
       },
       {
         "matchup": "Minnesota Timberwolves @ Utah Jazz",
@@ -20387,7 +20423,11 @@
         "edge": 4.2,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "miss",
+        "actual_total": 234,
+        "actual_home": 115,
+        "actual_away": 119,
+        "win_result": "hit"
       },
       {
         "matchup": "New Orleans Pelicans @ Los Angeles Lakers",
@@ -20404,10 +20444,22 @@
         "edge": 6.4,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "hit",
+        "actual_total": 214,
+        "actual_home": 111,
+        "actual_away": 103,
+        "win_result": "hit"
       }
     ],
-    "saved_at": "2026-12-14 06:08"
+    "saved_at": "2026-12-14 06:08",
+    "result": {
+      "hits": 8,
+      "total": 11,
+      "pct": 72.7,
+      "win_hits": 6,
+      "win_total": 11,
+      "win_pct": 54.5
+    }
   },
   {
     "date": "2026-12-15",
