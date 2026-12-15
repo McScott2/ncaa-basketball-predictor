@@ -20408,5 +20408,45 @@
       }
     ],
     "saved_at": "2026-12-14 06:08"
+  },
+  {
+    "date": "2026-12-15",
+    "predictions": [
+      {
+        "matchup": "San Antonio Spurs @ Cleveland Cavaliers",
+        "pick": "Cleveland Cavaliers",
+        "conf": 0.9373,
+        "ou": "UNDER",
+        "ou_line": 225.5,
+        "total": 222.2,
+        "fh_ou": "UNDER",
+        "fh_line": 107.1,
+        "god": true,
+        "tipoff": "02:00 AM WAT",
+        "day": "TODAY",
+        "edge": 3.3,
+        "strong_ou": false,
+        "line_source": "Model",
+        "result": "pending"
+      },
+      {
+        "matchup": "Denver Nuggets @ Portland Trail Blazers",
+        "pick": "Denver Nuggets",
+        "conf": 0.8716,
+        "ou": "UNDER",
+        "ou_line": 227.5,
+        "total": 224.1,
+        "fh_ou": "UNDER",
+        "fh_line": 108.1,
+        "god": true,
+        "tipoff": "05:00 AM WAT",
+        "day": "TODAY",
+        "edge": 3.4,
+        "strong_ou": false,
+        "line_source": "Model",
+        "result": "pending"
+      }
+    ],
+    "saved_at": "2026-12-15 01:12"
   }
 ]
