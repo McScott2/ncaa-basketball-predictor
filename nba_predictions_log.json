@@ -20479,7 +20479,11 @@
         "edge": 3.3,
         "strong_ou": false,
         "line_source": "Model",
-        "result": "pending"
+        "result": "miss",
+        "actual_total": 230,
+        "actual_home": 113,
+        "actual_away": 117,
+        "win_result": "miss"
       },
       {
         "matchup": "Denver Nuggets @ Portland Trail Blazers",
@@ -20496,10 +20500,22 @@
         "edge": 3.4,
         "strong_ou": false,
         "line_source": "Model",
-        "result": "pending"
+        "result": "miss",
+        "actual_total": 231,
+        "actual_home": 111,
+        "actual_away": 120,
+        "win_result": "hit"
       }
     ],
-    "saved_at": "2026-12-15 01:12"
+    "saved_at": "2026-12-15 01:12",
+    "result": {
+      "hits": 0,
+      "total": 2,
+      "pct": 0.0,
+      "win_hits": 1,
+      "win_total": 2,
+      "win_pct": 50.0
+    }
   },
   {
     "date": "2026-12-16",

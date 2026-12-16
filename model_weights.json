@@ -1,6 +1,6 @@
 {
-  "version": 569,
-  "updated": "2026-12-16 02:07",
+  "version": 570,
+  "updated": "2026-12-16 07:38",
   "weights": {
     "pythagorean": 0.5,
     "efficiency": 0.2585,
@@ -11,10 +11,10 @@
     "pace_weight": 1.0,
     "def_penalty": 0.98,
     "b2b_penalty": 0.97,
-    "strong_ou_threshold": 15.5
+    "strong_ou_threshold": 16.0
   },
   "notes": [
-    "strong_ou_threshold: 15.0 \u2192 15.5 (Strong O/U only 40%)",
+    "strong_ou_threshold: 15.5 \u2192 16.0 (Strong O/U only 40%)",
     "pythagorean: 0.500 \u2192 0.500 (win acc low at 53%)",
     "form: 0.050 \u2192 0.050"
   ]
