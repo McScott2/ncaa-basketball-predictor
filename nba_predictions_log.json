@@ -20535,7 +20535,11 @@
         "edge": 8.6,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "hit",
+        "actual_total": 233,
+        "actual_home": 119,
+        "actual_away": 114,
+        "win_result": "hit"
       },
       {
         "matchup": "LA Clippers @ Charlotte Hornets",
@@ -20552,7 +20556,11 @@
         "edge": 8.4,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "miss",
+        "actual_total": 195,
+        "actual_home": 109,
+        "actual_away": 86,
+        "win_result": "miss"
       },
       {
         "matchup": "Phoenix Suns @ Detroit Pistons",
@@ -20569,7 +20577,11 @@
         "edge": 12.7,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "hit",
+        "actual_total": 228,
+        "actual_home": 108,
+        "actual_away": 120,
+        "win_result": "miss"
       },
       {
         "matchup": "Golden State Warriors @ Indiana Pacers",
@@ -20586,7 +20598,11 @@
         "edge": 4.9,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "hit",
+        "actual_total": 235,
+        "actual_home": 129,
+        "actual_away": 106,
+        "win_result": "hit"
       },
       {
         "matchup": "Cleveland Cavaliers @ Orlando Magic",
@@ -20603,7 +20619,11 @@
         "edge": 17.6,
         "strong_ou": true,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "miss",
+        "actual_total": 242,
+        "actual_home": 112,
+        "actual_away": 130,
+        "win_result": "hit"
       },
       {
         "matchup": "Dallas Mavericks @ Brooklyn Nets",
@@ -20620,7 +20640,11 @@
         "edge": 7.9,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "miss",
+        "actual_total": 242,
+        "actual_home": 118,
+        "actual_away": 124,
+        "win_result": "hit"
       },
       {
         "matchup": "San Antonio Spurs @ Toronto Raptors",
@@ -20637,7 +20661,11 @@
         "edge": 16.7,
         "strong_ou": true,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "hit",
+        "actual_total": 199,
+        "actual_home": 93,
+        "actual_away": 106,
+        "win_result": "hit"
       },
       {
         "matchup": "Utah Jazz @ Chicago Bulls",
@@ -20654,7 +20682,11 @@
         "edge": 15.7,
         "strong_ou": true,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "hit",
+        "actual_total": 227,
+        "actual_home": 131,
+        "actual_away": 96,
+        "win_result": "hit"
       },
       {
         "matchup": "Miami Heat @ Memphis Grizzlies",
@@ -20671,7 +20703,11 @@
         "edge": 11.5,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "hit",
+        "actual_total": 219,
+        "actual_home": 113,
+        "actual_away": 106,
+        "win_result": "hit"
       },
       {
         "matchup": "New York Knicks @ New Orleans Pelicans",
@@ -20688,7 +20724,11 @@
         "edge": 3.0,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "miss",
+        "actual_total": 227,
+        "actual_home": 113,
+        "actual_away": 114,
+        "win_result": "hit"
       },
       {
         "matchup": "Sacramento Kings @ Oklahoma City Thunder",
@@ -20705,7 +20745,11 @@
         "edge": 5.5,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "miss",
+        "actual_total": 215,
+        "actual_home": 113,
+        "actual_away": 102,
+        "win_result": "hit"
       },
       {
         "matchup": "Milwaukee Bucks @ Houston Rockets",
@@ -20722,7 +20766,11 @@
         "edge": 5.1,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "miss",
+        "actual_total": 233,
+        "actual_home": 122,
+        "actual_away": 111,
+        "win_result": "hit"
       },
       {
         "matchup": "Los Angeles Lakers @ Minnesota Timberwolves",
@@ -20739,9 +20787,78 @@
         "edge": 3.2,
         "strong_ou": false,
         "line_source": "Vegas",
+        "result": "miss",
+        "actual_total": 239,
+        "actual_home": 118,
+        "actual_away": 121,
+        "win_result": "hit"
+      }
+    ],
+    "saved_at": "2026-12-16 02:07",
+    "result": {
+      "hits": 6,
+      "total": 13,
+      "pct": 46.2,
+      "win_hits": 11,
+      "win_total": 13,
+      "win_pct": 84.6
+    }
+  },
+  {
+    "date": "2026-12-17",
+    "predictions": [
+      {
+        "matchup": "Portland Trail Blazers @ Indiana Pacers",
+        "pick": "Indiana Pacers",
+        "conf": 0.9147,
+        "ou": "OVER",
+        "ou_line": 226.5,
+        "total": 235.6,
+        "fh_ou": "OVER",
+        "fh_line": 107.6,
+        "god": true,
+        "tipoff": "01:00 AM WAT",
+        "day": "TODAY",
+        "edge": 9.1,
+        "strong_ou": false,
+        "line_source": "Vegas",
+        "result": "pending"
+      },
+      {
+        "matchup": "Dallas Mavericks @ Philadelphia 76ers",
+        "pick": "Philadelphia 76ers",
+        "conf": 0.5429,
+        "ou": "UNDER",
+        "ou_line": 224.5,
+        "total": 223.3,
+        "fh_ou": "UNDER",
+        "fh_line": 106.6,
+        "god": false,
+        "tipoff": "01:00 AM WAT",
+        "day": "TODAY",
+        "edge": 1.2,
+        "strong_ou": false,
+        "line_source": "Vegas",
+        "result": "pending"
+      },
+      {
+        "matchup": "Atlanta Hawks @ Denver Nuggets",
+        "pick": "Denver Nuggets",
+        "conf": 0.7819,
+        "ou": "UNDER",
+        "ou_line": 233.5,
+        "total": 233.4,
+        "fh_ou": "UNDER",
+        "fh_line": 110.9,
+        "god": true,
+        "tipoff": "03:00 AM WAT",
+        "day": "TODAY",
+        "edge": 0.1,
+        "strong_ou": false,
+        "line_source": "Vegas",
         "result": "pending"
       }
     ],
-    "saved_at": "2026-12-16 02:07"
+    "saved_at": "2026-12-17 12:44"
   }
 ]
