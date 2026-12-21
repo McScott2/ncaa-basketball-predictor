@@ -1,6 +1,6 @@
 {
-  "version": 580,
-  "updated": "2026-12-20 19:50",
+  "version": 581,
+  "updated": "2026-12-21 14:46",
   "weights": {
     "pythagorean": 0.5,
     "efficiency": 0.2585,
@@ -13,7 +13,5 @@
     "b2b_penalty": 0.97,
     "strong_ou_threshold": 17.0
   },
-  "notes": [
-    "total_bias: -1.90 \u2192 -1.80 (avg error was -3.3pts)"
-  ]
+  "notes": []
 }
