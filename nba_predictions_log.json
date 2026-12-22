@@ -21487,7 +21487,11 @@
         "edge": 9.7,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "miss",
+        "actual_total": 203,
+        "actual_home": 107,
+        "actual_away": 96,
+        "win_result": "miss"
       },
       {
         "matchup": "New York Knicks @ Cleveland Cavaliers",
@@ -21504,7 +21508,11 @@
         "edge": 0.4,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "miss",
+        "actual_total": 207,
+        "actual_home": 107,
+        "actual_away": 100,
+        "win_result": "hit"
       },
       {
         "matchup": "Sacramento Kings @ Orlando Magic",
@@ -21521,7 +21529,11 @@
         "edge": 3.3,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "hit",
+        "actual_total": 239,
+        "actual_home": 136,
+        "actual_away": 103,
+        "win_result": "miss"
       },
       {
         "matchup": "Portland Trail Blazers @ Brooklyn Nets",
@@ -21538,7 +21550,11 @@
         "edge": 2.4,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "hit",
+        "actual_total": 207,
+        "actual_home": 112,
+        "actual_away": 95,
+        "win_result": "miss"
       },
       {
         "matchup": "Chicago Bulls @ Miami Heat",
@@ -21555,7 +21571,11 @@
         "edge": 13.1,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "miss",
+        "actual_total": 250,
+        "actual_home": 128,
+        "actual_away": 122,
+        "win_result": "hit"
       },
       {
         "matchup": "Phoenix Suns @ Minnesota Timberwolves",
@@ -21572,7 +21592,11 @@
         "edge": 0.3,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "hit",
+        "actual_total": 232,
+        "actual_home": 113,
+        "actual_away": 119,
+        "win_result": "miss"
       },
       {
         "matchup": "Memphis Grizzlies @ New Orleans Pelicans",
@@ -21589,7 +21613,11 @@
         "edge": 9.6,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "hit",
+        "actual_total": 192,
+        "actual_home": 90,
+        "actual_away": 102,
+        "win_result": "hit"
       },
       {
         "matchup": "Milwaukee Bucks @ San Antonio Spurs",
@@ -21606,7 +21634,11 @@
         "edge": 3.8,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "miss",
+        "actual_total": 221,
+        "actual_home": 118,
+        "actual_away": 103,
+        "win_result": "miss"
       },
       {
         "matchup": "Indiana Pacers @ Los Angeles Lakers",
@@ -21623,7 +21655,11 @@
         "edge": 10.1,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "miss",
+        "actual_total": 217,
+        "actual_home": 109,
+        "actual_away": 108,
+        "win_result": "hit"
       },
       {
         "matchup": "Denver Nuggets @ LA Clippers",
@@ -21640,9 +21676,78 @@
         "edge": 6.7,
         "strong_ou": false,
         "line_source": "Vegas",
+        "result": "hit",
+        "actual_total": 214,
+        "actual_home": 88,
+        "actual_away": 126,
+        "win_result": "hit"
+      }
+    ],
+    "saved_at": "2026-12-21 14:46",
+    "result": {
+      "hits": 5,
+      "total": 10,
+      "pct": 50.0,
+      "win_hits": 5,
+      "win_total": 10,
+      "win_pct": 50.0
+    }
+  },
+  {
+    "date": "2026-12-22",
+    "predictions": [
+      {
+        "matchup": "Toronto Raptors @ Washington Wizards",
+        "pick": "Washington Wizards",
+        "conf": 0.619,
+        "ou": "UNDER",
+        "ou_line": 221.5,
+        "total": 215.0,
+        "fh_ou": "UNDER",
+        "fh_line": 105.2,
+        "god": false,
+        "tipoff": "01:00 AM WAT",
+        "day": "TODAY",
+        "edge": 6.5,
+        "strong_ou": false,
+        "line_source": "Vegas",
+        "result": "pending"
+      },
+      {
+        "matchup": "Detroit Pistons @ Oklahoma City Thunder",
+        "pick": "Oklahoma City Thunder",
+        "conf": 0.8515,
+        "ou": "OVER",
+        "ou_line": 218.5,
+        "total": 230.4,
+        "fh_ou": "OVER",
+        "fh_line": 103.8,
+        "god": true,
+        "tipoff": "02:00 AM WAT",
+        "day": "TODAY",
+        "edge": 11.9,
+        "strong_ou": false,
+        "line_source": "Vegas",
+        "result": "pending"
+      },
+      {
+        "matchup": "Dallas Mavericks @ Golden State Warriors",
+        "pick": "Golden State Warriors",
+        "conf": 0.6023,
+        "ou": "UNDER",
+        "ou_line": 227.5,
+        "total": 225.8,
+        "fh_ou": "UNDER",
+        "fh_line": 108.1,
+        "god": false,
+        "tipoff": "04:30 AM WAT",
+        "day": "TODAY",
+        "edge": 1.7,
+        "strong_ou": false,
+        "line_source": "Vegas",
         "result": "pending"
       }
     ],
-    "saved_at": "2026-12-21 14:46"
+    "saved_at": "2026-12-22 13:46"
   }
 ]
