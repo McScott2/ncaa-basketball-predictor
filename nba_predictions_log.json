@@ -22098,5 +22098,96 @@
       "win_total": 15,
       "win_pct": 60.0
     }
+  },
+  {
+    "date": "2026-12-25",
+    "predictions": [
+      {
+        "matchup": "San Antonio Spurs @ New York Knicks",
+        "pick": "New York Knicks",
+        "conf": 0.8735,
+        "ou": "OVER",
+        "ou_line": 213.5,
+        "total": 221.2,
+        "fh_ou": "OVER",
+        "fh_line": 101.4,
+        "god": true,
+        "tipoff": "06:00 PM WAT",
+        "day": "TODAY",
+        "edge": 7.7,
+        "strong_ou": false,
+        "line_source": "Vegas",
+        "result": "pending"
+      },
+      {
+        "matchup": "Miami Heat @ Boston Celtics",
+        "pick": "Boston Celtics",
+        "conf": 0.95,
+        "ou": "UNDER",
+        "ou_line": 227.5,
+        "total": 223.3,
+        "fh_ou": "UNDER",
+        "fh_line": 108.1,
+        "god": true,
+        "tipoff": "08:30 PM WAT",
+        "day": "TODAY",
+        "edge": 4.2,
+        "strong_ou": false,
+        "line_source": "Vegas",
+        "result": "pending"
+      },
+      {
+        "matchup": "Philadelphia 76ers @ Los Angeles Lakers",
+        "pick": "Los Angeles Lakers",
+        "conf": 0.8103,
+        "ou": "OVER",
+        "ou_line": 220.5,
+        "total": 225.2,
+        "fh_ou": "OVER",
+        "fh_line": 104.7,
+        "god": true,
+        "tipoff": "11:00 PM WAT",
+        "day": "TODAY",
+        "edge": 4.7,
+        "strong_ou": false,
+        "line_source": "Vegas",
+        "result": "pending"
+      },
+      {
+        "matchup": "Oklahoma City Thunder @ Minnesota Timberwolves",
+        "pick": "Oklahoma City Thunder",
+        "conf": 0.7415,
+        "ou": "UNDER",
+        "ou_line": 223.5,
+        "total": 223.5,
+        "fh_ou": "UNDER",
+        "fh_line": 106.2,
+        "god": true,
+        "tipoff": "02:00 AM WAT",
+        "day": "TODAY",
+        "edge": 0.0,
+        "strong_ou": false,
+        "line_source": "Vegas",
+        "result": "pending"
+      },
+      {
+        "matchup": "Denver Nuggets @ Golden State Warriors",
+        "pick": "Denver Nuggets",
+        "conf": 0.6658,
+        "ou": "UNDER",
+        "ou_line": 234.5,
+        "total": 226.4,
+        "fh_ou": "UNDER",
+        "fh_line": 111.4,
+        "god": false,
+        "tipoff": "04:30 AM WAT",
+        "day": "TODAY",
+        "edge": 8.1,
+        "strong_ou": false,
+        "line_source": "Vegas",
+        "result": "pending"
+      }
+    ],
+    "saved_at": "2026-12-25 13:26"
   }
 ]
