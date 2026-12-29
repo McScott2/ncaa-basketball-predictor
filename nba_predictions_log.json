@@ -22684,7 +22684,11 @@
         "edge": 10.1,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "hit",
+        "actual_total": 203,
+        "actual_home": 108,
+        "actual_away": 95,
+        "win_result": "miss"
       },
       {
         "matchup": "Cleveland Cavaliers @ Boston Celtics",
@@ -22701,7 +22705,11 @@
         "edge": 3.4,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "hit",
+        "actual_total": 254,
+        "actual_home": 134,
+        "actual_away": 120,
+        "win_result": "hit"
       },
       {
         "matchup": "Golden State Warriors @ Phoenix Suns",
@@ -22718,7 +22726,11 @@
         "edge": 8.5,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "miss",
+        "actual_total": 217,
+        "actual_home": 110,
+        "actual_away": 107,
+        "win_result": "miss"
       },
       {
         "matchup": "Minnesota Timberwolves @ Denver Nuggets",
@@ -22735,10 +22747,22 @@
         "edge": 9.2,
         "strong_ou": false,
         "line_source": "Vegas",
-        "result": "pending"
+        "result": "hit",
+        "actual_total": 214,
+        "actual_home": 101,
+        "actual_away": 113,
+        "win_result": "miss"
       }
     ],
-    "saved_at": "2026-12-28 16:02"
+    "saved_at": "2026-12-28 16:02",
+    "result": {
+      "hits": 3,
+      "total": 4,
+      "pct": 75.0,
+      "win_hits": 1,
+      "win_total": 4,
+      "win_pct": 25.0
+    }
   },
   {
     "date": "2026-12-29",
